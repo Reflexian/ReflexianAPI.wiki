@@ -39,6 +39,6 @@ Create an instance of ReflexianAPI on startup, this will be used universally in 
 ```
 **TIP** Make sure you have your API key, found on ``mc.reflexian.com`` by using /api
 
-
+All API responses are in JSON.
 
 #### All set? You can now move on!
