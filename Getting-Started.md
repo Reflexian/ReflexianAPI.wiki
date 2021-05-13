@@ -29,6 +29,7 @@ Double-check you have the following dependencies, as they are a requirement:
 
 Create an instance of ReflexianAPI on startup, this will be used universally in your project.
 
+``Replace <API KEY HERE> with your API Key.``
 ```java
     private static ReflexianAPI reflexianAPI;
     
