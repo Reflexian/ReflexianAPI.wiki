@@ -14,7 +14,7 @@ Add this to your maven pom.xml
     <dependency>
         <groupId>com.github.RefIexian</groupId>
 	<artifactId>ReflexianAPI</artifactId>
-	<version>1.0</version>
+	<version>1.0-B</version>
     </dependency>
 </dependencies>	
 
