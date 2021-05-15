@@ -23,7 +23,7 @@ The response (in Json) looks something like this
 ...
 ``` 
 
-We then need to get the "player" field, to access the rank. We do this by doing ``playerJ.get("player")`` and then getting the JsonObject. We can then access the ``rank`` field.
+We then need to get the ``player`` field, to access the rank. We do this by doing ``playerJ.get("player")`` and then getting the JsonObject. We can then access the ``rank`` field.
 
 **Reminders**
 
