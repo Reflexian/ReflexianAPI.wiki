@@ -1,6 +1,8 @@
 ### Step 1 - Maven
 
-Add this to your maven pom.xml
+Add this to your maven pom.xml, replacing ``VERSION`` with the JitPack version below.
+
+[![](https://jitpack.io/v/RefIexian/ReflexianAPI.svg)](https://jitpack.io/#RefIexian/ReflexianAPI)
 
 ```xml
 <repositories>
@@ -14,7 +16,7 @@ Add this to your maven pom.xml
     <dependency>
         <groupId>com.github.RefIexian</groupId>
 	<artifactId>ReflexianAPI</artifactId>
-	<version>1.0-A</version>
+	<version>VERSION</version>
     </dependency>
 </dependencies>	
 
