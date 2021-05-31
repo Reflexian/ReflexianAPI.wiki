@@ -27,7 +27,7 @@ We then need to get the ``player`` field, to access the rank. We do this by doin
 
 **Reminders**
 
-* Response field ``success`` may be ``false``. If that's the case, an Exception will be thrown (which extends ReflexianException). Always plan for the worst!
+* Response field ``success`` may be ``false``. If that's the case, an Exception will be thrown (which is an instance of ReflexianException). Always plan for the worst!
 * In this case, all players have a rank field, but sometimes a user may not have that specific field (such as settings, etc).
 
 
