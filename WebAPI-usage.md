@@ -1,7 +1,5 @@
 ## Format
 
-## **It is not currently possible to retrieve an API key yet!**
-
 ``api.reflexian.com/api/{version}/{request}/{value}?key={apiKey}``
 
 Keep in mind the following things while you use our WebAPI
