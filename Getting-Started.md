@@ -2,7 +2,7 @@
 
 Add this to your maven pom.xml, replacing ``VERSION`` with the JitPack version below.
 
-[![](https://jitpack.io/v/RefIexian/ReflexianAPI.svg)](https://jitpack.io/#RefIexian/ReflexianAPI)
+[![](https://jitpack.io/v/Reflexian/ReflexianAPI.svg)](https://jitpack.io/#Reflexian/ReflexianAPI)
 
 ```xml
 <repositories>
@@ -14,7 +14,7 @@ Add this to your maven pom.xml, replacing ``VERSION`` with the JitPack version b
 	
 <dependencies>
     <dependency>
-        <groupId>com.github.RefIexian</groupId>
+        <groupId>com.github.Reflexian</groupId>
 	<artifactId>ReflexianAPI</artifactId>
 	<version>VERSION</version>
     </dependency>
