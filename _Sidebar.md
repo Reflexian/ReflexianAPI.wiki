@@ -1,15 +1,11 @@
 * [Getting Started](https://github.com/RefIexian/ReflexianAPI/wiki/Getting-Started)
-* Basic usage
-   * Coming Soon
-
-* Advanced usage
-   * Coming Soon
-
+* [Basic usage](https://github.com/Reflexian/ReflexianAPI/wiki/Basic-usage)
 * [WebAPI usage](https://github.com/RefIexian/ReflexianAPI/wiki/WebAPI-usage)
    * [Format](https://github.com/RefIexian/ReflexianAPI/wiki/WebAPI-usage#format)
    * [Request types](https://github.com/RefIexian/ReflexianAPI/wiki/WebAPI-usage#request-types)
    * [Other fields](https://github.com/RefIexian/ReflexianAPI/wiki/WebAPI-usage#other-fields)
 
-* Discord Linking
-   * Username
-   * API Key
+* [Discord Linking](https://github.com/Reflexian/ReflexianAPI/wiki/Discord-Linking)
+   * [Username](https://github.com/Reflexian/ReflexianAPI/wiki/Discord-Linking#username)
+   * [API Key](https://github.com/Reflexian/ReflexianAPI/wiki/Discord-Linking#api-key)
+* [Licenses](https://github.com/Reflexian/ReflexianAPI/wiki/Licenses)
