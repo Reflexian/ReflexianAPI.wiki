@@ -1,3 +1,5 @@
+## **The licenses API is not released yet.**
+
 ## Utilizing the Licenses API
 
 ### Security
