@@ -40,15 +40,15 @@ Now on every api query, you'll be authenticated!
 All request bodies are in JSON
 
 ### Get License
-**GET** ``/api/licenses/{license.uuid}``
+**GET** ``api.reflexian.com/api/v1/licenses/{license.uuid}``
 Get a license with that uuid, does not require an API Key. ``Returns License as Json``
 
 ### Get All Licenses
-**GET** ``/api/licenses/``
+**GET** ``api.reflexian.com/api/v1/licenses/``
 Get all licenses you own, requires an API Key. ``Returns License Json Array``
 
 ### Create a license
-**POST** ``/api/licenses/`` 
+**POST** ``api.reflexian.com/api/v1/licenses/`` 
 Create a new license
 <table>
    <thead>
@@ -88,7 +88,7 @@ Create a new license
 </table>
 
 ### Delete a license
-**DELETE** ``/api/licenses/`` Delete a license with uuid, requires an API Key.
+**DELETE** ``api.reflexian.com/api/v1/licenses/`` Delete a license with uuid, requires an API Key.
 ```json
 {
   "uuid":"{license.uuid}"
@@ -96,7 +96,7 @@ Create a new license
 ```
 
 ### Edit a license
-**PATCH** ``/api/licenses/{license.uuid}`` Edit a license with uuid, requires an API Key.
+**PATCH** ``api.reflexian.com/api/v1/licenses/{license.uuid}`` Edit a license with uuid, requires an API Key.
 <table>
    <thead>
       <tr>
