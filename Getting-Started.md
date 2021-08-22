@@ -7,16 +7,16 @@ Add this to your maven pom.xml, replacing ``VERSION`` with the JitPack version b
 ```xml
 <repositories>
     <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
+        <id>reflexian-repo</id>
+        <url>https://repository.reflexian.com/releases/</url>
     </repository>
 </repositories>
 	
 <dependencies>
     <dependency>
-        <groupId>com.github.Reflexian</groupId>
-	<artifactId>ReflexianAPI</artifactId>
-	<version>VERSION</version>
+        <groupId>com.reflexian</groupId>
+        <artifactId>publicapi</artifactId>
+        <version>VERSION</version>
     </dependency>
 </dependencies>	
 
