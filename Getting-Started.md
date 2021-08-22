@@ -1,6 +1,6 @@
 ### Step 1 - Maven
 
-Add this to your maven pom.xml, replacing ``VERSION`` with the JitPack version below.
+Add this to your maven pom.xml.
 
 [![](https://jitpack.io/v/Reflexian/ReflexianAPI.svg)](https://jitpack.io/#Reflexian/ReflexianAPI)
 
@@ -16,7 +16,7 @@ Add this to your maven pom.xml, replacing ``VERSION`` with the JitPack version b
     <dependency>
         <groupId>com.reflexian</groupId>
         <artifactId>publicapi</artifactId>
-        <version>VERSION</version>
+        <version>1.0-D</version>
     </dependency>
 </dependencies>	
 
